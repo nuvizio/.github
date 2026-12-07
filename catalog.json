@@ -8,10 +8,10 @@
     "local_pushed": "2026-11-09T00:56:31Z",
     "default_branch": "master",
     "upstream_parent": "AI4Finance-Foundation/FinGPT",
-    "upstream_pushed": "2026-11-18T13:36:04Z",
+    "upstream_pushed": "2026-12-07T01:21:00Z",
     "ahead_by": 0,
-    "behind_by": 4,
-    "sync_status": "Behind (-4 commits)"
+    "behind_by": 8,
+    "sync_status": "Behind (-8 commits)"
   },
   {
     "name": "nuvizio.github.io",
@@ -36,10 +36,10 @@
     "local_pushed": "2026-11-09T00:56:38Z",
     "default_branch": "main",
     "upstream_parent": "rasbt/LLMs-from-scratch",
-    "upstream_pushed": "2026-11-26T15:25:17Z",
+    "upstream_pushed": "2026-12-05T16:50:06Z",
     "ahead_by": 0,
-    "behind_by": 10,
-    "sync_status": "Behind (-10 commits)"
+    "behind_by": 14,
+    "sync_status": "Behind (-14 commits)"
   },
   {
     "name": "leetcode",
@@ -61,13 +61,13 @@
     "is_private": false,
     "category": "Reference, Learning & Finance",
     "description": "Curated list of project-based tutorials",
-    "local_pushed": "2026-11-23T18:14:40Z",
+    "local_pushed": "2026-11-30T19:19:00Z",
     "default_branch": "master",
     "upstream_parent": "practical-tutorials/project-based-learning",
-    "upstream_pushed": "2026-11-23T06:41:02Z",
-    "ahead_by": 3,
-    "behind_by": 3,
-    "sync_status": "Diverged (+3 / -3)"
+    "upstream_pushed": "2026-11-30T06:42:34Z",
+    "ahead_by": 4,
+    "behind_by": 4,
+    "sync_status": "Diverged (+4 / -4)"
   },
   {
     "name": "GPT-SoVITS",
@@ -106,10 +106,10 @@
     "local_pushed": "2026-11-09T00:56:07Z",
     "default_branch": "main",
     "upstream_parent": "Open-Dev-Society/OpenStock",
-    "upstream_pushed": "2026-11-22T04:42:27Z",
+    "upstream_pushed": "2026-12-05T08:10:49Z",
     "ahead_by": 0,
-    "behind_by": 34,
-    "sync_status": "Behind (-34 commits)"
+    "behind_by": 40,
+    "sync_status": "Behind (-40 commits)"
   },
   {
     "name": "nanochat",
@@ -148,10 +148,10 @@
     "local_pushed": "2026-11-09T00:45:09Z",
     "default_branch": "master",
     "upstream_parent": "public-apis/public-apis",
-    "upstream_pushed": "2026-11-30T03:49:51Z",
+    "upstream_pushed": "2026-12-05T18:29:59Z",
     "ahead_by": 0,
-    "behind_by": 554,
-    "sync_status": "Behind (-554 commits)"
+    "behind_by": 681,
+    "sync_status": "Behind (-681 commits)"
   },
   {
     "name": "PaddleOCR",
@@ -162,10 +162,10 @@
     "local_pushed": "2025-10-30T02:42:35Z",
     "default_branch": "main",
     "upstream_parent": "PaddlePaddle/PaddleOCR",
-    "upstream_pushed": "2026-09-16T03:31:50Z",
+    "upstream_pushed": "2026-12-03T07:14:18Z",
     "ahead_by": 0,
-    "behind_by": 178,
-    "sync_status": "Behind (-178 commits)"
+    "behind_by": 179,
+    "sync_status": "Behind (-179 commits)"
   },
   {
     "name": "build-your-own-x",
@@ -190,10 +190,10 @@
     "local_pushed": "2025-11-02T07:08:47Z",
     "default_branch": "master",
     "upstream_parent": "Comfy-Org/ComfyUI",
-    "upstream_pushed": "2026-11-30T00:12:29Z",
+    "upstream_pushed": "2026-12-07T04:47:58Z",
     "ahead_by": 0,
-    "behind_by": 2272,
-    "sync_status": "Behind (-2272 commits)"
+    "behind_by": 2327,
+    "sync_status": "Behind (-2327 commits)"
   },
   {
     "name": "HeyGem",
@@ -246,10 +246,10 @@
     "local_pushed": "2026-11-09T00:56:44Z",
     "default_branch": "master",
     "upstream_parent": "FFmpeg-Builds/FFmpeg-Builds",
-    "upstream_pushed": "2026-11-29T13:44:57Z",
+    "upstream_pushed": "2026-12-06T13:52:33Z",
     "ahead_by": 0,
-    "behind_by": 10,
-    "sync_status": "Behind (-10 commits)"
+    "behind_by": 13,
+    "sync_status": "Behind (-13 commits)"
   },
   {
     "name": "LatentSync",
@@ -274,10 +274,10 @@
     "local_pushed": "2026-11-09T00:45:08Z",
     "default_branch": "master",
     "upstream_parent": "google-ai-edge/mediapipe",
-    "upstream_pushed": "2026-11-26T20:50:38Z",
+    "upstream_pushed": "2026-12-05T06:55:59Z",
     "ahead_by": 0,
-    "behind_by": 134,
-    "sync_status": "Behind (-134 commits)"
+    "behind_by": 174,
+    "sync_status": "Behind (-174 commits)"
   },
   {
     "name": "Sonic",
@@ -316,10 +316,10 @@
     "local_pushed": "2026-11-09T00:58:05Z",
     "default_branch": "master",
     "upstream_parent": "livekit/livekit",
-    "upstream_pushed": "2026-11-30T02:41:17Z",
+    "upstream_pushed": "2026-12-07T04:39:20Z",
     "ahead_by": 0,
-    "behind_by": 88,
-    "sync_status": "Behind (-88 commits)"
+    "behind_by": 111,
+    "sync_status": "Behind (-111 commits)"
   },
   {
     "name": "mediasoup",
@@ -330,10 +330,10 @@
     "local_pushed": "2025-11-03T16:29:38Z",
     "default_branch": "v3",
     "upstream_parent": "versatica/mediasoup",
-    "upstream_pushed": "2026-11-29T21:48:56Z",
+    "upstream_pushed": "2026-12-06T19:38:55Z",
     "ahead_by": 0,
-    "behind_by": 681,
-    "sync_status": "Behind (-681 commits)"
+    "behind_by": 705,
+    "sync_status": "Behind (-705 commits)"
   },
   {
     "name": "spec-kit",
@@ -344,10 +344,10 @@
     "local_pushed": "2026-11-09T00:58:46Z",
     "default_branch": "main",
     "upstream_parent": "github/spec-kit",
-    "upstream_pushed": "2026-11-26T21:54:22Z",
+    "upstream_pushed": "2026-12-04T19:53:18Z",
     "ahead_by": 0,
-    "behind_by": 136,
-    "sync_status": "Behind (-136 commits)"
+    "behind_by": 193,
+    "sync_status": "Behind (-193 commits)"
   },
   {
     "name": "llm-course",
@@ -372,7 +372,7 @@
     "local_pushed": "2026-11-09T00:55:12Z",
     "default_branch": "master",
     "upstream_parent": "facefusion/facefusion",
-    "upstream_pushed": "2026-11-29T23:10:48Z",
+    "upstream_pushed": "2026-12-04T20:09:34Z",
     "ahead_by": 0,
     "behind_by": 0,
     "sync_status": "In Sync"
@@ -386,10 +386,10 @@
     "local_pushed": "2025-11-06T19:09:19Z",
     "default_branch": "main",
     "upstream_parent": "vllm-project/vllm",
-    "upstream_pushed": "2026-11-30T04:49:10Z",
+    "upstream_pushed": "2026-12-07T04:54:02Z",
     "ahead_by": 0,
-    "behind_by": 15438,
-    "sync_status": "Behind (-15438 commits)"
+    "behind_by": 15936,
+    "sync_status": "Behind (-15936 commits)"
   },
   {
     "name": "frame-interpolation",
@@ -525,7 +525,7 @@
     "description": "ACE-Step: A Step Towards Music Generation Foundation Model",
     "local_pushed": "2026-11-09T00:45:09Z",
     "default_branch": "main",
-    "upstream_parent": "ace-step/ACE-Step",
+    "upstream_parent": "ACE-Music/ACE-Step",
     "upstream_pushed": "2026-02-15T04:57:54Z",
     "ahead_by": 0,
     "behind_by": 0,
@@ -568,10 +568,10 @@
     "local_pushed": "2026-11-09T00:45:06Z",
     "default_branch": "master",
     "upstream_parent": "FFmpeg/FFmpeg",
-    "upstream_pushed": "2026-11-30T04:13:27Z",
+    "upstream_pushed": "2026-12-07T04:42:52Z",
     "ahead_by": 0,
-    "behind_by": 689,
-    "sync_status": "Behind (-689 commits)"
+    "behind_by": 921,
+    "sync_status": "Behind (-921 commits)"
   },
   {
     "name": "ffmpeg-kit",
@@ -596,10 +596,10 @@
     "local_pushed": "2025-11-11T20:34:29Z",
     "default_branch": "master",
     "upstream_parent": "pion/webrtc",
-    "upstream_pushed": "2026-11-27T23:06:44Z",
+    "upstream_pushed": "2026-12-06T14:11:49Z",
     "ahead_by": 0,
-    "behind_by": 302,
-    "sync_status": "Behind (-302 commits)"
+    "behind_by": 305,
+    "sync_status": "Behind (-305 commits)"
   },
   {
     "name": "YuE",
@@ -722,10 +722,10 @@
     "local_pushed": "2025-11-30T09:10:19Z",
     "default_branch": "main",
     "upstream_parent": "deepbeepmeep/WanGP",
-    "upstream_pushed": "2026-11-29T22:05:15Z",
+    "upstream_pushed": "2026-12-02T17:54:13Z",
     "ahead_by": 0,
-    "behind_by": 1124,
-    "sync_status": "Behind (-1124 commits)"
+    "behind_by": 1126,
+    "sync_status": "Behind (-1126 commits)"
   },
   {
     "name": "ai-toolkit",
@@ -736,10 +736,10 @@
     "local_pushed": "2026-11-09T01:01:08Z",
     "default_branch": "main",
     "upstream_parent": "ostris/ai-toolkit",
-    "upstream_pushed": "2026-11-29T23:57:41Z",
+    "upstream_pushed": "2026-12-07T04:10:20Z",
     "ahead_by": 0,
-    "behind_by": 13,
-    "sync_status": "Behind (-13 commits)"
+    "behind_by": 23,
+    "sync_status": "Behind (-23 commits)"
   },
   {
     "name": "Z-Image",
@@ -806,10 +806,10 @@
     "local_pushed": "2026-11-09T01:00:45Z",
     "default_branch": "main",
     "upstream_parent": "ultraworkers/claw-code",
-    "upstream_pushed": "2026-11-29T03:13:11Z",
+    "upstream_pushed": "2026-12-06T12:03:29Z",
     "ahead_by": 0,
-    "behind_by": 26,
-    "sync_status": "Behind (-26 commits)"
+    "behind_by": 27,
+    "sync_status": "Behind (-27 commits)"
   },
   {
     "name": "docling",
@@ -820,10 +820,10 @@
     "local_pushed": "2026-04-17T15:20:25Z",
     "default_branch": "main",
     "upstream_parent": "docling-project/docling",
-    "upstream_pushed": "2026-11-28T15:34:48Z",
+    "upstream_pushed": "2026-12-04T16:23:28Z",
     "ahead_by": 0,
-    "behind_by": 1060,
-    "sync_status": "Behind (-1060 commits)"
+    "behind_by": 1073,
+    "sync_status": "Behind (-1073 commits)"
   },
   {
     "name": "pandoc",
@@ -834,10 +834,10 @@
     "local_pushed": "2026-04-18T21:19:40Z",
     "default_branch": "main",
     "upstream_parent": "jgm/pandoc",
-    "upstream_pushed": "2026-11-30T04:44:53Z",
+    "upstream_pushed": "2026-12-07T04:10:10Z",
     "ahead_by": 0,
-    "behind_by": 998,
-    "sync_status": "Behind (-998 commits)"
+    "behind_by": 1050,
+    "sync_status": "Behind (-1050 commits)"
   },
   {
     "name": "unsloth",
@@ -848,10 +848,10 @@
     "local_pushed": "2026-04-23T14:44:20Z",
     "default_branch": "main",
     "upstream_parent": "unslothai/unsloth",
-    "upstream_pushed": "2026-11-30T04:56:40Z",
+    "upstream_pushed": "2026-12-07T05:02:53Z",
     "ahead_by": 0,
-    "behind_by": 11428,
-    "sync_status": "Behind (-11428 commits)"
+    "behind_by": 12718,
+    "sync_status": "Behind (-12718 commits)"
   },
   {
     "name": "readest",
@@ -862,10 +862,10 @@
     "local_pushed": "2026-04-29T18:30:49Z",
     "default_branch": "main",
     "upstream_parent": "readest/readest",
-    "upstream_pushed": "2026-11-29T22:40:54Z",
+    "upstream_pushed": "2026-12-07T04:44:28Z",
     "ahead_by": 0,
-    "behind_by": 2052,
-    "sync_status": "Behind (-2052 commits)"
+    "behind_by": 2193,
+    "sync_status": "Behind (-2193 commits)"
   },
   {
     "name": "hermes-agent",
@@ -876,10 +876,10 @@
     "local_pushed": "2026-05-02T10:38:03Z",
     "default_branch": "main",
     "upstream_parent": "NousResearch/hermes-agent",
-    "upstream_pushed": "2026-11-30T04:54:01Z",
+    "upstream_pushed": "2026-12-07T05:02:51Z",
     "ahead_by": 0,
-    "behind_by": 71149,
-    "sync_status": "Behind (-71149 commits)"
+    "behind_by": 76509,
+    "sync_status": "Behind (-76509 commits)"
   },
   {
     "name": "whisperX",
@@ -918,10 +918,10 @@
     "local_pushed": "2026-05-03T21:04:34Z",
     "default_branch": "main",
     "upstream_parent": "ueberdosis/tiptap",
-    "upstream_pushed": "2026-11-28T21:16:22Z",
+    "upstream_pushed": "2026-12-04T14:42:23Z",
     "ahead_by": 0,
-    "behind_by": 757,
-    "sync_status": "Behind (-757 commits)"
+    "behind_by": 776,
+    "sync_status": "Behind (-776 commits)"
   },
   {
     "name": "impeccable",
@@ -932,10 +932,10 @@
     "local_pushed": "2026-05-04T23:38:08Z",
     "default_branch": "main",
     "upstream_parent": "pbakaus/impeccable",
-    "upstream_pushed": "2026-11-29T01:13:39Z",
+    "upstream_pushed": "2026-12-07T04:01:47Z",
     "ahead_by": 0,
-    "behind_by": 3328,
-    "sync_status": "Behind (-3328 commits)"
+    "behind_by": 3934,
+    "sync_status": "Behind (-3934 commits)"
   },
   {
     "name": "html-ppt-skill",
@@ -974,10 +974,10 @@
     "local_pushed": "2026-05-12T21:26:16Z",
     "default_branch": "main",
     "upstream_parent": "shadcn-ui/ui",
-    "upstream_pushed": "2026-11-27T08:19:49Z",
+    "upstream_pushed": "2026-12-06T08:30:18Z",
     "ahead_by": 0,
-    "behind_by": 528,
-    "sync_status": "Behind (-528 commits)"
+    "behind_by": 567,
+    "sync_status": "Behind (-567 commits)"
   },
   {
     "name": "html-anything",
@@ -988,10 +988,10 @@
     "local_pushed": "2026-11-09T01:04:59Z",
     "default_branch": "main",
     "upstream_parent": "nexu-io/openmotion",
-    "upstream_pushed": "2026-11-30T04:46:26Z",
+    "upstream_pushed": "2026-12-07T04:59:41Z",
     "ahead_by": 0,
-    "behind_by": 854,
-    "sync_status": "Behind (-854 commits)"
+    "behind_by": 899,
+    "sync_status": "Behind (-899 commits)"
   },
   {
     "name": "pretext",
@@ -1016,10 +1016,10 @@
     "local_pushed": "2026-09-17T00:37:30Z",
     "default_branch": "main",
     "upstream_parent": "bilawalsidhu/gods-eye-view",
-    "upstream_pushed": "2026-11-30T04:58:01Z",
+    "upstream_pushed": "2026-12-07T04:44:35Z",
     "ahead_by": 0,
-    "behind_by": 5575,
-    "sync_status": "Behind (-5575 commits)"
+    "behind_by": 6750,
+    "sync_status": "Behind (-6750 commits)"
   },
   {
     "name": "screenshot-to-code",
@@ -1044,10 +1044,10 @@
     "local_pushed": "2026-11-09T01:04:42Z",
     "default_branch": "master",
     "upstream_parent": "virgiliojr94/book-to-skill",
-    "upstream_pushed": "2026-11-29T21:22:30Z",
+    "upstream_pushed": "2026-12-06T21:21:54Z",
     "ahead_by": 0,
-    "behind_by": 52,
-    "sync_status": "Behind (-52 commits)"
+    "behind_by": 76,
+    "sync_status": "Behind (-76 commits)"
   },
   {
     "name": "bifrost",
@@ -1058,10 +1058,10 @@
     "local_pushed": "2026-09-28T10:19:13Z",
     "default_branch": "dev",
     "upstream_parent": "maximhq/bifrost",
-    "upstream_pushed": "2026-11-30T03:17:34Z",
+    "upstream_pushed": "2026-12-07T04:13:46Z",
     "ahead_by": 0,
-    "behind_by": 2089,
-    "sync_status": "Behind (-2089 commits)"
+    "behind_by": 2432,
+    "sync_status": "Behind (-2432 commits)"
   },
   {
     "name": "paperclip",
@@ -1072,10 +1072,10 @@
     "local_pushed": "2026-09-25T09:45:05Z",
     "default_branch": "master",
     "upstream_parent": "paperclipai/paperclip",
-    "upstream_pushed": "2026-11-30T04:07:04Z",
+    "upstream_pushed": "2026-12-07T04:44:56Z",
     "ahead_by": 0,
-    "behind_by": 4124,
-    "sync_status": "Behind (-4124 commits)"
+    "behind_by": 4562,
+    "sync_status": "Behind (-4562 commits)"
   },
   {
     "name": "claude-plugins-official",
@@ -1086,10 +1086,10 @@
     "local_pushed": "2026-11-09T01:06:02Z",
     "default_branch": "main",
     "upstream_parent": "anthropics/claude-plugins-official",
-    "upstream_pushed": "2026-11-29T07:38:02Z",
+    "upstream_pushed": "2026-12-06T02:37:26Z",
     "ahead_by": 0,
-    "behind_by": 155,
-    "sync_status": "Behind (-155 commits)"
+    "behind_by": 212,
+    "sync_status": "Behind (-212 commits)"
   },
   {
     "name": "VoiceStudio",
@@ -1100,10 +1100,10 @@
     "local_pushed": "2026-09-29T11:52:32Z",
     "default_branch": "main",
     "upstream_parent": "debpalash/VoiceStudio",
-    "upstream_pushed": "2026-11-30T04:55:08Z",
+    "upstream_pushed": "2026-12-06T23:20:41Z",
     "ahead_by": 0,
-    "behind_by": 4991,
-    "sync_status": "Behind (-4991 commits)"
+    "behind_by": 0,
+    "sync_status": "Unknown"
   },
   {
     "name": "OpenHands",
@@ -1114,10 +1114,10 @@
     "local_pushed": "2026-09-30T15:38:00Z",
     "default_branch": "main",
     "upstream_parent": "OpenHands/OpenHands",
-    "upstream_pushed": "2026-11-30T03:24:34Z",
+    "upstream_pushed": "2026-12-07T01:58:49Z",
     "ahead_by": 0,
-    "behind_by": 911,
-    "sync_status": "Behind (-911 commits)"
+    "behind_by": 998,
+    "sync_status": "Behind (-998 commits)"
   },
   {
     "name": "lexbor",
@@ -1128,10 +1128,10 @@
     "local_pushed": "2026-11-09T00:45:03Z",
     "default_branch": "master",
     "upstream_parent": "lexbor/lexbor",
-    "upstream_pushed": "2026-11-26T19:39:14Z",
+    "upstream_pushed": "2026-12-03T21:14:08Z",
     "ahead_by": 0,
-    "behind_by": 95,
-    "sync_status": "Behind (-95 commits)"
+    "behind_by": 113,
+    "sync_status": "Behind (-113 commits)"
   },
   {
     "name": "Scrapling",
@@ -1142,10 +1142,10 @@
     "local_pushed": "2026-11-09T01:07:30Z",
     "default_branch": "main",
     "upstream_parent": "D4Vinci/Scrapling",
-    "upstream_pushed": "2026-11-29T21:54:36Z",
+    "upstream_pushed": "2026-12-06T21:39:36Z",
     "ahead_by": 0,
-    "behind_by": 47,
-    "sync_status": "Behind (-47 commits)"
+    "behind_by": 67,
+    "sync_status": "Behind (-67 commits)"
   },
   {
     "name": "laya",
@@ -1170,10 +1170,10 @@
     "local_pushed": "2026-10-17T14:25:00Z",
     "default_branch": "main",
     "upstream_parent": "morluto/rea",
-    "upstream_pushed": "2026-11-30T04:48:54Z",
+    "upstream_pushed": "2026-12-07T05:02:46Z",
     "ahead_by": 0,
-    "behind_by": 7180,
-    "sync_status": "Behind (-7180 commits)"
+    "behind_by": 9373,
+    "sync_status": "Behind (-9373 commits)"
   },
   {
     "name": "oil-ui",
@@ -1184,10 +1184,10 @@
     "local_pushed": "2026-11-09T01:07:20Z",
     "default_branch": "main",
     "upstream_parent": "oil-oil/oil-ui",
-    "upstream_pushed": "2026-11-30T03:27:15Z",
+    "upstream_pushed": "2026-12-07T04:38:28Z",
     "ahead_by": 0,
-    "behind_by": 22,
-    "sync_status": "Behind (-22 commits)"
+    "behind_by": 28,
+    "sync_status": "Behind (-28 commits)"
   },
   {
     "name": "book-ai",
@@ -1251,7 +1251,7 @@
     "is_private": false,
     "category": "Internal & Proprietary Systems",
     "description": "Nuvizio Organization Profile & Live Repository Catalog",
-    "local_pushed": "2026-11-23T04:37:20Z",
+    "local_pushed": "2026-11-30T04:58:18Z",
     "default_branch": "main",
     "upstream_parent": null,
     "upstream_pushed": null,
@@ -1268,10 +1268,10 @@
     "local_pushed": "2026-11-10T05:57:19Z",
     "default_branch": "main",
     "upstream_parent": "meta/astryx",
-    "upstream_pushed": "2026-11-30T03:32:23Z",
+    "upstream_pushed": "2026-12-07T04:49:09Z",
     "ahead_by": 0,
-    "behind_by": 1702,
-    "sync_status": "Behind (-1702 commits)"
+    "behind_by": 2021,
+    "sync_status": "Behind (-2021 commits)"
   },
   {
     "name": "agency-agents",
@@ -1282,10 +1282,10 @@
     "local_pushed": "2026-11-09T00:27:04Z",
     "default_branch": "main",
     "upstream_parent": "msitarzewski/agency-agents",
-    "upstream_pushed": "2026-11-09T00:27:04Z",
+    "upstream_pushed": "2026-12-03T17:06:38Z",
     "ahead_by": 0,
-    "behind_by": 0,
-    "sync_status": "In Sync"
+    "behind_by": 16,
+    "sync_status": "Behind (-16 commits)"
   },
   {
     "name": "vgpu",
@@ -1296,10 +1296,10 @@
     "local_pushed": "2026-10-16T18:46:59Z",
     "default_branch": "canary",
     "upstream_parent": "vercel-labs/vgpu",
-    "upstream_pushed": "2026-10-16T18:46:59Z",
+    "upstream_pushed": "2026-12-05T16:49:33Z",
     "ahead_by": 0,
-    "behind_by": 0,
-    "sync_status": "In Sync"
+    "behind_by": 24,
+    "sync_status": "Behind (-24 commits)"
   },
   {
     "name": "agent-browser",
@@ -1310,10 +1310,10 @@
     "local_pushed": "2026-11-11T04:20:06Z",
     "default_branch": "main",
     "upstream_parent": "vercel-labs/agent-browser",
-    "upstream_pushed": "2026-11-27T02:10:30Z",
+    "upstream_pushed": "2026-12-06T18:35:29Z",
     "ahead_by": 0,
-    "behind_by": 81,
-    "sync_status": "Behind (-81 commits)"
+    "behind_by": 111,
+    "sync_status": "Behind (-111 commits)"
   },
   {
     "name": "ppt-master",
@@ -1324,10 +1324,10 @@
     "local_pushed": "2026-11-11T08:07:24Z",
     "default_branch": "main",
     "upstream_parent": "hugohe3/ppt-master",
-    "upstream_pushed": "2026-11-28T02:53:01Z",
+    "upstream_pushed": "2026-12-07T04:13:29Z",
     "ahead_by": 0,
-    "behind_by": 23,
-    "sync_status": "Behind (-23 commits)"
+    "behind_by": 38,
+    "sync_status": "Behind (-38 commits)"
   },
   {
     "name": "vork",
@@ -1338,10 +1338,10 @@
     "local_pushed": "2026-11-15T19:08:19Z",
     "default_branch": "main",
     "upstream_parent": "voyager-so/vork",
-    "upstream_pushed": "2026-11-27T15:31:38Z",
+    "upstream_pushed": "2026-12-07T04:09:38Z",
     "ahead_by": 0,
-    "behind_by": 6,
-    "sync_status": "Behind (-6 commits)"
+    "behind_by": 13,
+    "sync_status": "Behind (-13 commits)"
   },
   {
     "name": "minimind",
@@ -1370,5 +1370,19 @@
     "ahead_by": 0,
     "behind_by": 0,
     "sync_status": "In Sync"
+  },
+  {
+    "name": "blender-skills",
+    "is_fork": true,
+    "is_private": false,
+    "category": "Media Infrastructure & Compute Tooling",
+    "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
+    "local_pushed": "2026-12-01T18:34:37Z",
+    "default_branch": "main",
+    "upstream_parent": "EL4CTEO/blender-skills",
+    "upstream_pushed": "2026-12-04T22:36:07Z",
+    "ahead_by": 0,
+    "behind_by": 5,
+    "sync_status": "Behind (-5 commits)"
   }
 ]
